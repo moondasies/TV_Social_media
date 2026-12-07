@@ -1,0 +1,9 @@
+{"out":"/tmp/claude-0/s/729808169423/scratchpad/test_reel.mp4",
+ "headline":"POV: you didn't panic-sell during Nifty's {r|3-day fall}",
+ "chart":{"title":"NIFTY 50 · 30m","seed":11,
+   "segments":[{"n":6,"drift":0.12,"vol":0.12},{"n":44,"drift":-0.16,"vol":0.14},{"n":8,"drift":0.06,"vol":0.08},{"n":7,"drift":0.05,"vol":0.08,"gap":0.9}],
+   "day_labels":[[3,"Tue"],[17,"Wed"],[31,"Thu"],[45,"Fri"],[60,"Mon"]],
+   "annotations":[{"at":59,"text":"GIFT NIFTY: GAP-UP","dy":120,"dx":-40,"after":58,"size":30}]},
+ "teaser":"wait for Monday…",
+ "reveal":{"label":"Gift Nifty on Monday morning:","photo":"celebrating_friend.jpg","focus":[0.55,0.3]},
+ "source":"Gift Nifty +0.7% premium, 7:35 AM · 7 Dec 2026"}

@@ -1,0 +1,64 @@
+# Single source of truth for handles, cadence and posting times (IST).
+# Handles marked confirm: true were proposed in the handover and need the founder's OK.
+# Existing official accounts found on tradeved.com (7 Dec 2026): Instagram @tradeved_official, X @TradeVed_in,
+# YouTube @TradeVedOfficial, LinkedIn /company/tradeved.
+timezone: Asia/Kolkata
+auto_publish: false            # global kill-switch; nothing is ever posted while false
+
+instagram:
+  meme:
+    handle: "@tradeved.meme"
+    confirm: false
+    role: reach and DM shares
+    per_day: 2
+    min_reels_per_day: 1
+    post_times: ["13:00", "21:00"]
+    auto_publish: false
+  news:
+    handle: "@tradewith.news"
+    confirm: true
+    role: daily habit, what happened in markets and money today
+    per_day: 2
+    post_times: ["08:45", "18:00"]   # morning card, evening explainer or reel
+    auto_publish: false
+  education:
+    handle: "@tradewith.education"
+    confirm: true
+    role: trust, trading and money concepts
+    per_day: 1
+    post_times: ["19:30"]
+    auto_publish: false
+  main:
+    handle: "@tradewith.main"      # or reuse @tradeved_official? founder to decide
+    confirm: true
+    role: conversion (product, brand, challenges)
+    per_day: 1
+    post_times: ["18:30"]
+    auto_publish: false
+
+blog:
+  site: https://www.tradeved.com/blog   # currently /coming-soon
+  per_week: 3
+  days: [Mon, Wed, Fri]
+  auto_publish: false
+
+newsletter:
+  name: "The Money Letter"
+  day: Sun
+  time: "08:00"
+  auto_publish: false
+
+secondary:
+  telegram: {handle: "TBD", per_day: 1, auto_publish: false}
+  x:        {handle: "@TradeVed_in", per_day: 2, auto_publish: false}
+  linkedin: {handle: "tradeved", per_day: 1, auto_publish: false}
+
+reports:
+  gtm_weekly: Mon
+  competitor_light: weekly (inside /gtm)
+  competitor_deep: first Monday of the month
+
+cta:
+  primary: "Join the waitlist"
+  url: https://www.tradeved.com/waitlist
+  utm: "?utm_source={channel}&utm_medium=social&utm_campaign={series}&utm_content={date}"

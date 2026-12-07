@@ -1,0 +1,8 @@
+{"type":"carousel","out_dir":"content/2026-12-07/education/01_closing_auction","handle":"@tradewith.education","accent":"y","source":"For information/education only. Not investment advice.",
+ "slides":[
+  {"kind":"cover","kicker":"NEW FROM 7 DEC","title":"The market now {y|closes differently}. Meet the 3:30–3:40 auction.","sub":"NSE's closing auction, explained in 6 slides","size":96},
+  {"kind":"points","title":"What changed today","points":["Regular trading: {y|9:15 am – 3:30 pm}","Closing auction: {y|3:30 – 3:40 pm}. It used to start at 3:15.","Post-close session: {y|3:50 – 4:00 pm}, trades at the official closing price"]},
+  {"kind":"points","title":"Inside the 10 minutes","points":["{y|3:31 – 3:36}: market and limit orders allowed","{y|After 3:36}: limit orders only","Order entry stops at a {y|random moment} between 3:38 and 3:40"]},
+  {"kind":"stat","big":"Why random?","label":"So nobody can time the last second.","note":"A random end makes it harder to push the closing price with a last-moment order. The closing price matters: it values your holdings, mutual fund NAVs and index levels."},
+  {"kind":"points","numbered":false,"title":"On expiry day","points":["Expiring derivatives now settle on a {y|30-minute VWAP}: the average price over the last 30 minutes, weighted by volume.","Earlier, they settled on the auction price.","F&O cut-off times changed too. Check your broker's notice before expiry."]},
+  {"kind":"cta","title":"Learn the rules {y|before} you trade on them.","sub":"Quizzes, a glossary and paper trading with virtual money, on TradeVed.","button":"Join the waitlist →"}]}

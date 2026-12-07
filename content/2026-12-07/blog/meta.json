@@ -1,0 +1,117 @@
+{
+  "title_options": [
+    "Paper Trading in India: How to Start and the Mistakes That Make It Useless",
+    "Paper Trading in India: A 7-Step Guide for Beginners",
+    "Paper Trading India: Practise Trading Without Money, the Right Way"
+  ],
+  "meta_description": "What paper trading is, a 7-step way to start in India, the mistakes that make practice useless, and when to move to real money. Backed by SEBI data.",
+  "slug": "paper-trading-india-guide",
+  "primary_keyword": "paper trading in India",
+  "secondary_keywords": [
+    "paper trading app India",
+    "virtual trading India",
+    "how to practice stock trading without money",
+    "is paper trading useful",
+    "paper trading vs real trading",
+    "paper trading mistakes"
+  ],
+  "internal_links": [
+    "https://www.tradeved.com/paper-trading",
+    "https://www.tradeved.com/journal",
+    "https://www.tradeved.com/ai",
+    "https://www.tradeved.com/quiz",
+    "https://www.tradeved.com/quest",
+    "https://www.tradeved.com/glossary",
+    "https://www.tradeved.com/calculators",
+    "https://www.tradeved.com/waitlist"
+  ],
+  "featured_image": "featured.jpg",
+  "featured_image_alt": "A young Indian learner practising trades on a paper trading screen with a virtual balance and a trading journal beside it",
+  "sources": [
+    {
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html",
+      "used_for": "93% of individual F&O traders lost money FY22-FY24; net losses over Rs 1.8 lakh crore; ~Rs 2 lakh avg per loss-maker"
+    },
+    {
+      "url": "https://business-standard.com/markets/news/over-93-retail-traders-lost-money-in-f-o-in-three-years-says-sebi-124092300853_1.html",
+      "used_for": "Corroboration of Sept 2024 study; under-30 share 31% FY23 to 43% FY24"
+    },
+    {
+      "url": "https://www.newsonair.gov.in/sebi-study-reveals-individual-traders-face-severe-losses-in-equity-fo-segment",
+      "used_for": "Under-30 share 31% to 43%"
+    },
+    {
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751900271726.pdf",
+      "used_for": "FY25: ~91% individual traders net loss"
+    },
+    {
+      "url": "https://www.business-standard.com/markets/news/net-losses-of-traders-in-fo-widens-in-fy25-sebi-study-125070701221_1.html",
+      "used_for": "FY25 net losses Rs 1,05,603 crore vs Rs 74,812 crore FY24"
+    },
+    {
+      "url": "https://www.businesstoday.in/markets/story/rs91685-cr-lost-88-of-individual-traders-lost-money-in-fy26-options-drove-92-of-losses-550474-2026-08-21",
+      "used_for": "FY26: 87.7% loss-makers, Rs 91,685 crore net losses"
+    },
+    {
+      "url": "https://morungexpress.com/885-pc-of-traders-under-30-lost-money-in-fo-trading-in-fy26-sebi-study",
+      "used_for": "FY26: ~88.5% of under-30 traders lost money"
+    },
+    {
+      "url": "https://business-standard.com/markets/stock-market-news/sebi-warns-investors-against-using-unauthorised-virtual-trading-platforms-124110400804_1.html",
+      "used_for": "SEBI Nov 2024 advisory on unauthorised virtual/paper trading platforms"
+    },
+    {
+      "url": "https://onetradejournal.com/glossary/paper-trading",
+      "used_for": "Background: slippage and costs omitted in paper trading (not quoted)"
+    }
+  ],
+  "keyword_research": {
+    "queries": [
+      "paper trading India",
+      "paper trading app India",
+      "virtual trading India",
+      "how to practice stock trading without money",
+      "is paper trading useful",
+      "paper trading vs real trading slippage brokerage STT India",
+      "is paper trading legal in India",
+      "how long to paper trade before real money"
+    ],
+    "paa": [
+      "Is paper trading legal in India?",
+      "Which is the best paper trading app in India?",
+      "Is paper trading useful?",
+      "How long should you paper trade before using real money?",
+      "Why do paper trading results differ from real trading?",
+      "Can I paper trade options in India?",
+      "What is a demo trading account?"
+    ],
+    "top5": [
+      {
+        "url": "https://www.asianetnews.com/finance/best-paper-trading-app/",
+        "covers": "Best-app listicle, benefits",
+        "gaps": "No mistakes section, no cost/slippage method, no move-to-real-money checklist"
+      },
+      {
+        "url": "https://flattrade.in/learn/glossary/paper-trading/",
+        "covers": "Glossary definition and basics",
+        "gaps": "Thin; no steps, no SEBI data, no FAQ"
+      },
+      {
+        "url": "https://invezz.com/trading/best-paper-trading-apps-in-india/",
+        "covers": "Affiliate-style app ranking; Rs 10 lakh+ virtual balances",
+        "gaps": "Encourages unrealistic balances; no process or journalling"
+      },
+      {
+        "url": "https://fyers.in/blog/what-is-paper-trading/",
+        "covers": "Meaning, benefits, legality (says SEBI does not restrict)",
+        "gaps": "Omits SEBI Nov 2024 advisory on unauthorised platforms; no realistic-cost method"
+      },
+      {
+        "url": "https://www.wrightresearch.in/blog/what-is-paper-trading-in-india/",
+        "covers": "Definition, benefits, platforms, generic steps",
+        "gaps": "No position-size realism, no loss data, no transition criteria"
+      }
+    ],
+    "note": "WebFetch was blocked for sebi.gov.in in this sandbox; top-5 notes and figures come from search-result extracts, not full page reads."
+  }
+}

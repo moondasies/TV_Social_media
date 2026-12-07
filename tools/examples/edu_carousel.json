@@ -1,0 +1,8 @@
+{"type":"carousel","out_dir":"/tmp/claude-0/s/729808169423/scratchpad/t_car","handle":"@tradewith.education","accent":"y","source":"For education only. Not investment advice.",
+ "slides":[
+  {"kind":"cover","kicker":"MONEY BASICS","title":"What is the {y|repo rate}, and why does your EMI care?","sub":"Explained in 5 slides","photo":"defeated_papa_vest.jpg","focus":[0.5,0.35],"photo_h":520},
+  {"kind":"points","title":"Repo rate in one line","points":["It's the rate at which {y|RBI lends to banks} for short periods.","Banks pass it on: {r|higher repo} → higher loan rates.","Repo-linked home loans can reprice within {w|a quarter}."]},
+  {"kind":"stat","big":"₹3,200+","label":"extra a month on a ₹50 lakh, 20-yr home loan if the rate goes up 1%","note":"Illustrative maths: 8.5% → 9.5%. Your bank's reset date decides when it hits."},
+  {"kind":"chart","title":"What a {r|surprise hike} can look like on a chart","chart":{"title":"INDEX · 15m","seed":3,"segments":[{"n":25,"drift":0.02,"vol":0.12},{"n":6,"drift":-0.5,"vol":0.3},{"n":25,"drift":0.15,"vol":0.2}]},"caption":"Markets often move on the {w|surprise}, not the hike itself."},
+  {"kind":"compare","title":"EMI or tenure?","left":{"head":"Higher EMI","lines":["Loan ends on time","Less total interest","Tighter monthly budget"]},"right":{"head":"Longer tenure","lines":["EMI stays the same","More total interest","Check your age limit"]}},
+  {"kind":"cta","title":"Practise money decisions {y|before} they cost you.","sub":"Learn with quizzes and paper trading on TradeVed.","button":"Join the waitlist →"}]}

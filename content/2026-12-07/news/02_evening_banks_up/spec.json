@@ -1,0 +1,7 @@
+{"type":"carousel","out_dir":"content/2026-12-07/news/02_evening_banks_up","handle":"@tradewith.news","accent":"g","source":"For information/education only. Not investment advice.",
+ "slides":[
+  {"kind":"cover","kicker":"60-SEC EXPLAINER","title":"RBI {r|hiked} rates. Bank stocks went {g|up}. Why?","sub":"Friday's policy day, explained","photo":"confused_office_phone.jpg","focus":[0.5,0.3]},
+  {"kind":"stat","big":"+1.33%","label":"Bank Nifty on RBI policy day, closing at 64,118.75","note":"Same day, Nifty Realty fell 1.51%. One rate decision, two very different reactions. (Fri 4 Dec 2026)"},
+  {"kind":"points","title":"The margin math, simply","points":["Many loans are {w|repo-linked}, so they reset fast. Five PSU banks raised these rates by {r|50 bps} within a day.","Deposit rates move slowly. A tracker found only {g|6 of 39 banks} had raised 1-year FD rates since October.","Earn more on loans, pay about the same on deposits: margins can widen {w|for a while}."]},
+  {"kind":"compare","title":"Same hike, different feeling","left":{"head":"Borrowers","colour":"r","lines":["Repo-linked EMIs can rise","PNB and IOB: 8.35% → 8.85%","Reset dates decide when"]},"right":{"head":"Savers","colour":"g","lines":["Existing FDs keep their old rate","New FD rates rising slowly","Compare before renewing"]}},
+  {"kind":"cta","title":"Markets react to the {w|surprise}, not just the news.","sub":"The Street expected 25 bps. RBI did 50. Follow for the why behind every move.","button":"Follow @tradewith.news"}]}

@@ -1,0 +1,73 @@
+{
+ "out": "content/2026-12-07/meme/02_reel_closing_auction/reel.mp4",
+ "headline": "NSE's new closing auction, {g|day 1}",
+ "chart": {
+  "title": "NIFTY 50 · 5m",
+  "seed": 21,
+  "segments": [
+   {
+    "n": 14,
+    "drift": 0.05,
+    "vol": 0.08
+   },
+   {
+    "n": 22,
+    "drift": -0.02,
+    "vol": 0.07
+   },
+   {
+    "n": 20,
+    "drift": 0.03,
+    "vol": 0.06
+   },
+   {
+    "n": 10,
+    "drift": 0.0,
+    "vol": 0.04
+   }
+  ],
+  "day_labels": [
+   [
+    0,
+    "9:15"
+   ],
+   [
+    18,
+    "11:00"
+   ],
+   [
+    42,
+    "1:00"
+   ],
+   [
+    65,
+    "3:30"
+   ]
+  ],
+  "annotations": [
+   {
+    "at": 62,
+    "text": "CLOSING AUCTION →",
+    "dy": 110,
+    "dx": -90,
+    "after": 60,
+    "size": 30,
+    "colour": "y"
+   }
+  ]
+ },
+ "teaser": "3:30 pm… market band hua?",
+ "reveal": {
+  "label": "Me at {g|3:35}, still not sure:",
+  "photo": "confused_clock_guy.jpg",
+  "focus": [
+   0.6,
+   0.42
+  ],
+  "colour_base": "w"
+ },
+ "source": "NSE closing auction 3:30–3:40 pm from 7 Dec 2026 · Illustrative chart",
+ "duration": 8,
+ "draw_until": 3.6,
+ "reveal_at": 4.0
+}

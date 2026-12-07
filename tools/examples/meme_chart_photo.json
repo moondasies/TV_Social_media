@@ -1,0 +1,6 @@
+{"out":"/tmp/claude-0/s/729808169423/scratchpad/test_meme2.jpg","layout":"chart_photo",
+ "headline":"RBI: {r|hikes rates 50 bps}\nBank Nifty: {g|+1,500 pts off the low}\nMe holding puts:",
+ "chart":{"title":"BANKNIFTY · 15m","seed":4,"height":380,
+   "segments":[{"n":30,"drift":-0.02,"vol":0.15},{"n":10,"drift":-0.25,"vol":0.2},{"n":30,"drift":0.3,"vol":0.25}]},
+ "photo":"confused_office_phone.jpg","focus":[0.5,0.3],
+ "source":"Bank Nifty bounced 1,500+ pts from day's low · 4 Dec 2026"}

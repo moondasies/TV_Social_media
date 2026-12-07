@@ -1,0 +1,4 @@
+Gallery of the approved samples (claude.ai artifact, private to the founder's account):
+https://claude.ai/artifact/NrjAxBXv48HjPBA6aVkqcC
+Figma source photos: https://www.figma.com/design/gLjE2spqpl3nkc3Iu7OU7b (nodes 1:2–1:5 approved samples; 3:2–3:4 added 7 Dec 2026)
+Note: the handover kit was never committed to the repo. On 7 Dec 2026 the samples were recovered from the gallery artifact and the photos from Figma.

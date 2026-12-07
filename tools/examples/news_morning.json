@@ -1,0 +1,5 @@
+{"type":"news_morning","out":"/tmp/claude-0/s/729808169423/scratchpad/t_news.jpg","handle":"@tradewith.news","date":"Mon · 7 Dec 2026",
+ "headline":"Gift Nifty signals a {g|gap-up} after RBI's {r|50 bps} surprise",
+ "tiles":[{"label":"Nifty 50 (Fri close)","value":"25,698.90","change":"+0.4%"},{"label":"Repo rate","value":"6.00%","change":"+50 bps"},{"label":"Gift Nifty premium","value":"+0.70%","change":""},{"label":"Bank Nifty off day's low","value":"1,500+ pts","change":"+"}],
+ "watch":["{w|Banks} reprice repo-linked loans after Friday's hike","{w|FII flows}: first full session after the policy","Weekly expiry this week: check your F&O exposure"],
+ "source":"Sources: RBI, NSE, HDFC Sky · 7:35 AM IST"}

@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+tools/remotion/public/
+tools/remotion/out/
+__pycache__/
+*.pyc
+frames/
+!reference/frames/
+.cache/
+*.tmp
+.DS_Store

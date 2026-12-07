@@ -1,0 +1,11 @@
+{
+ "out": "content/2026-12-07/meme/01_loan_vs_fd/meme.jpg",
+ "headline": "Loan rate hike: {r|live in 24 hours}\nFD rate hike: {g|still in transit}",
+ "setup": "Me refreshing my bank app every morning:",
+ "photo": "bored_fd_waiting_woman.jpg",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "source": "Loans: 5 PSU banks +50 bps by 5 Dec · FDs: only 6 of 39 banks hiked"
+}

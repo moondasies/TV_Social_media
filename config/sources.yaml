@@ -1,0 +1,27 @@
+# What /daily monitors. Official sources first. Mark reachability per session in research/daily/<date>/radar.md.
+official:
+  - {name: NSE circulars, url: https://www.nseindia.com/resources/exchange-communication-circulars}
+  - {name: NSE FII/DII, url: https://www.nseindia.com/reports/fii-dii}
+  - {name: BSE notices, url: https://www.bseindia.com/markets/MarketInfo/NoticesCirculars.aspx}
+  - {name: RBI press releases, url: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx}
+  - {name: SEBI circulars, url: https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0}
+  - {name: PIB finance, url: https://pib.gov.in}
+  - {name: MoSPI CPI calendar, url: https://mospi.gov.in}
+news:
+  - Business Standard markets, Economic Times Markets, Mint markets, Moneycontrol, CNBC-TV18, NDTV Profit
+  - HDFC Sky news (pre-open and close reports), Kotak Neo news, Upstox news
+data:
+  - query1.finance.yahoo.com (^NSEI, ^BSESN, ^NSEBANK OHLC for real charts; currently blocked)
+global:
+  - US: Fed calendar, BLS CPI/jobs; crude (Brent); USD/INR (RBI reference rate)
+ipos:
+  - NSE/BSE IPO pages first; chittorgarh / INDmoney trackers second. Grey-market figures only if quoted by a news outlet, and always labelled "grey-market, unofficial".
+culture:
+  - India cricket fixtures (BCCI), OTT weekly lists, Bollywood Friday releases, festivals, salary week (1st–7th), advance-tax dates (15 Jun/Sep/Dec/Mar), year-end "Wrapped" season
+audience:
+  - r/IndianStockMarket, r/IndianStreetBets, r/personalfinanceindia, r/IndiaInvestments (read only; follow sub rules)
+  - Quora finance Spaces; comments on our own posts
+competitors:
+  file: research/competitors/baseline.md   # meme, news, education, brand pages, creators, newsletters, blogs
+trends:
+  - Instagram reels audio browser (in-app, founder), Pinterest search "trading memes funny" (format study only)

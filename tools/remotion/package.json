@@ -1,0 +1,19 @@
+{
+  "name": "tradeved-reels",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render ChartReaction",
+    "sync-assets": "mkdir -p public && cp ../../assets/photos/*.jpg ../../assets/sfx/*.wav ../../assets/fonts/Inter-Black.otf ../../assets/fonts/Inter-Bold.otf ../../assets/fonts/Inter-Medium.otf ../../assets/fonts/Anton-Regular.ttf public/"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.6.3"
+  }
+}

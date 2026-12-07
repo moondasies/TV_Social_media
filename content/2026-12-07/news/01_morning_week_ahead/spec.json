@@ -1,0 +1,37 @@
+{
+ "type": "news_morning",
+ "out": "content/2026-12-07/news/01_morning_week_ahead/card.jpg",
+ "handle": "@tradewith.news",
+ "kicker": "WEEK AHEAD",
+ "date": "Mon · 7 Dec 2026",
+ "headline": "New {g|closing auction} today, {r|Fed} on Wednesday night. Busy week.",
+ "tiles": [
+  {
+   "label": "Nifty 50 · Fri close",
+   "value": "25,698.90",
+   "change": "+0.20%"
+  },
+  {
+   "label": "Sensex · Fri close",
+   "value": "83,796.94",
+   "change": "+0.52%"
+  },
+  {
+   "label": "Bank Nifty · Fri close",
+   "value": "64,118.75",
+   "change": "+1.33%"
+  },
+  {
+   "label": "RBI repo rate",
+   "value": "6.00%",
+   "change": "+50 bps"
+  }
+ ],
+ "watch": [
+  "{w|Today}: NSE closing auction moves to 3:30–3:40 pm",
+  "{w|Tue}: Nifty weekly expiry · {w|Thu}: Sensex weekly expiry",
+  "{w|Thu 12:30 am IST}: US Fed decision · {w|Thu 7 pm}: US CPI",
+  "{w|Mon 14 Dec}: India CPI (Nov)"
+ ],
+ "source": "Sources: NSE, BSE, RBI, Business Standard · closes as of Fri 4 Dec"
+}
