@@ -48,6 +48,19 @@ newsletter:
   time: "08:00"
   auto_publish: false
 
+youtube:
+  handle: "@TradeVedOfficial"
+  shorts_per_day: 1            # the day's best reel, re-used as a Short (same 1080×1920 MP4)
+  post_time: "20:00"
+  auto_publish: false
+
+reddit:
+  subs: ["r/IndianStockMarket", "r/IndiaInvestments", "r/personalfinanceindia"]
+  per_week: 2                  # helpful text posts / comments only; no links, no brand plugs (r/IndiaInvestments bans self-promotion)
+  auto_publish: false          # always posted by a human account after reading the sub's sidebar rules
+
+newsletter_rule: "The Money Letter goes out on Sundays only (08:00 IST). Never on other days."
+
 secondary:
   telegram: {handle: "TBD", per_day: 1, auto_publish: false}
   x:        {handle: "@TradeVed_in", per_day: 2, auto_publish: false}

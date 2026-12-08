@@ -1,0 +1,10 @@
+{"out":"content/2026-12-08/meme/02_reel_expiry_closing_auction/reel.mp4",
+ "headline":"New closing auction meets its {r|first Nifty expiry}",
+ "chart":{"title":"NIFTY 50 · 5m","seed":34,
+   "segments":[{"n":12,"drift":-0.06,"vol":0.09},{"n":20,"drift":0.05,"vol":0.08},{"n":18,"drift":-0.04,"vol":0.1},{"n":16,"drift":0.06,"vol":0.12}],
+   "day_labels":[[0,"9:15"],[18,"11:00"],[42,"1:00"],[65,"3:30"]],
+   "annotations":[{"at":62,"text":"EXPIRY + AUCTION →","dy":110,"dx":-110,"after":60,"size":30,"colour":"y"}]},
+ "teaser":"3:30 pm on expiry day…",
+ "reveal":{"label":"Me at {g|3:35}, positions settled?","photo":"confused_clock_guy.jpg","focus":[0.6,0.42],"colour_base":"w"},
+ "source":"Nifty weekly expiry Tue 8 Dec · closing auction 3:30–3:40 pm · Illustrative chart",
+ "duration":8,"draw_until":3.6,"reveal_at":4.0}
